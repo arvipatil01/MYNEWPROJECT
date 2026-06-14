@@ -8,3 +8,9 @@ node_modules/
 
 # Playwright
 /playwright/.auth/
+Amazon
+e2e
+node_modules
+OrangeHRM
+Screenshot
+Upload
